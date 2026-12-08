@@ -1,5 +1,5 @@
 ! Title: Arthur's Annoyances
-! TimeUpdated: 2026-11-17
+! TimeUpdated: 2026-12-08
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/aembleton/Arthurs-Annoyances/blob/master/filter.txt
 
@@ -7,6 +7,8 @@
 *$csp=script-src 'none',document,domain=dailymail.com|dailymail.co.uk|cbsnews.com|thesun.co.uk|independent.co.uk
 *$script,domain=dailymail.com|dailymail.co.uk|cbsnews.com|thesun.co.uk|independent.co.uk
 
+||flip-pay.com^
+||caltrop.io^
 independent.co.uk##.video
 independent.co.uk##.upNextVideos
 independent.co.uk##.hero.titlePanel.header
